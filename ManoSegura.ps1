@@ -2,11 +2,57 @@
 # No downloads, no admin. Every action asks the user (or runs under a time-limited "trust mode").
 # Panic key: Ctrl+Alt+P stops everything and disables the tool until the user runs "enable".
 # Copyright (c) 2026 pilahito - CloudTerm Source-Available License v1.0 (adapted). See LICENSE.
-param([Parameter(Position=0)][string]$Cmd = 'help', [Parameter(Position=1, ValueFromRemainingArguments=$true)][string[]]$Rest)
+param(
+  [Parameter(Position=0)][string]$Cmd = 'help',
+  [Parameter(Position=1, ValueFromRemainingArguments=$true)][string[]]$Rest,
+  [ValidateSet('Pi','ChatGPT','Claude','Gemini','Grok','Otro')][string]$Assistant
+)
 $ErrorActionPreference = 'Stop'
-$Version = '1.0.0'
+$Version = '1.1.0-dev'
 $Root  = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Self  = $MyInvocation.MyCommand.Path
+
+# These are display labels declared by the caller, never credentials or approvals.
+$Assistants = @{
+  Pi      = @{ Label = 'Pi / ChatGPT'; Code = 0x1F44B; Accent = '72,217,177' }
+  ChatGPT = @{ Label = 'ChatGPT';      Code = 0x1F44B; Accent = '72,217,177' }
+  Claude  = @{ Label = 'Claude';       Code = 0x1F44C; Accent = '255,173,131' }
+  Gemini  = @{ Label = 'Gemini';       Code = 0x1F91E; Accent = '133,182,255' }
+  Grok    = @{ Label = 'Grok';         Code = 0x270C;  Accent = '209,176,255' }
+  Otro    = @{ Label = 'Sin identificar / Unspecified'; Code = 0x1F590; Accent = '213,222,230' }
+}
+$declared = if ($Assistant) { $Assistant } else { ([string]$env:MANOSEGURA_ASSISTANT).Trim() }
+if (-not $Assistants.ContainsKey($declared)) { $declared = 'Otro' }
+$Actor = $Assistants[$declared]
+$Actions = @{
+  focus      = @{ Label = 'Cambiar ventana / Focus';  Code = 0x1F449 }
+  screenshot = @{ Label = 'Capturar / Capture';        Code = 0x1F590 }
+  click      = @{ Label = 'Pulsar / Click';             Code = 0x1F446 }
+  key        = @{ Label = 'Teclas / Keys';              Code = 0x1F446 }
+  type       = @{ Label = 'Escribir / Type';            Code = 0x270D }
+  paste      = @{ Label = 'Pegar / Paste';              Code = 0x270D }
+  scroll     = @{ Label = 'Desplazar / Scroll';         Code = 0x1F447 }
+  wait       = @{ Label = 'Esperar / Wait';             Code = 0x270B }
+  batch      = @{ Label = 'Revisar pasos / Review steps'; Code = 0x1F44D }
+  enable     = @{ Label = 'Reactivar / Re-enable';     Code = 0x270B }
+}
+function Get-ActionBadge([string]$Name) {
+  if ($Actions.ContainsKey($Name)) { return $Actions[$Name] }
+  @{ Label = 'Confirmar / Confirm'; Code = 0x270B }
+}
+function Hand([int]$Code) { [char]::ConvertFromUtf32($Code) }
+
+# The legend is informational and needs no target, WinForms or state files.
+if ($Cmd -eq 'legend') {
+  "Asistente declarado (sin verificar): $($Actor.Label)"
+  foreach ($id in @('Pi','ChatGPT','Claude','Gemini','Grok','Otro')) {
+    "$id : $(Hand $Assistants[$id].Code) $($Assistants[$id].Label)"
+  }
+  foreach ($id in @('focus','screenshot','click','key','type','paste','scroll','wait','batch','enable')) {
+    "$id : $(Hand $Actions[$id].Code) $($Actions[$id].Label)"
+  }
+  return
+}
 
 # ---------- flags ----------
 $DryRun = $false
@@ -70,7 +116,7 @@ public delegate bool EnumProc(IntPtr h, IntPtr p);
 [void][MS2.W]::SetProcessDPIAware()
 
 class ManoError : System.Exception { [int]$Code; ManoError([string]$m, [int]$c) : base($m) { $this.Code = $c } }
-function Log($m) { try { Add-Content -Path $LogFile -Encoding UTF8 -Value ("{0:yyyy-MM-dd HH:mm:ss} [{1}] {2}" -f (Get-Date), $PID, $m) } catch {} }
+function Log($m) { try { Add-Content -Path $LogFile -Encoding UTF8 -Value ("{0:yyyy-MM-dd HH:mm:ss} [{1}] [declarado: {2}] {3}" -f (Get-Date), $PID, $Actor.Label, $m) } catch {} }
 function Fail($m) { Log "RECHAZADO: $m"; throw [ManoError]::new($m, 2) }
 function Cancelled($m) { Log "CANCELADO: $m"; throw [ManoError]::new("CANCELADO: $m", 3) }
 
@@ -82,7 +128,7 @@ function Get-Monitors {
     $dd = New-Object MS2.W+DISPLAY_DEVICE; $dd.cb = [Runtime.InteropServices.Marshal]::SizeOf($dd)
     $ids = @(); $i = 0
     while ([MS2.W]::EnumDisplayDevices($s.DeviceName, $i, [ref]$dd, 0)) { $ids += "$($dd.DeviceID) $($dd.DeviceString)"; $i++ }
-    [pscustomobject]@{ DeviceName=$s.DeviceName; Bounds=$s.Bounds; Primary=$s.Primary; MonitorId=($ids -join ' ; ') } })
+    [pscustomobject]@{ DeviceName=$s.DeviceName; Bounds=$s.Bounds; WorkingArea=$s.WorkingArea; Primary=$s.Primary; MonitorId=($ids -join ' ; ') } })
   $script:MonCache
 }
 function Find-Monitor([string]$spec) {
@@ -125,32 +171,44 @@ function Ensure-Panic {
 
 # ---------- confirmation dialog (on the target monitor) ----------
 function Confirm-Action([string]$desc, [switch]$NoTrust) {
-  if ($DryRun) { Write-Output "[dry-run] pediria permiso: $($desc -replace "`r`n",' | ')"; return $true }
-  if (-not $NoTrust -and (Trust-Active)) { Log "AUTO (modo confianza): $desc"; return $true }
+  $badge = Get-ActionBadge $Cmd
+  if ($DryRun) { Write-Host "[dry-run] $($Actor.Label) / $($badge.Label): $($desc -replace "`r`n",' | ')"; return $true }
+  if (-not $NoTrust -and (Trust-Active)) { Log "AUTO (modo confianza): $($badge.Label)"; return $true }
   $a = Get-TargetMonitor; $timeout = [int]$Cfg.ConfirmTimeoutSec
   $f = New-Object Windows.Forms.Form
-  $f.Text = 'ManoSegura - confirmar accion'; $f.TopMost = $true; $f.FormBorderStyle = 'FixedDialog'; $f.ControlBox = $false; $f.ShowInTaskbar = $false
-  $f.StartPosition = 'Manual'; $f.Size = New-Object Drawing.Size(560, 320); $f.BackColor = [Drawing.Color]::FromArgb(24,28,32); $f.ForeColor = [Drawing.Color]::White
-  $f.Location = New-Object Drawing.Point(($a.Bounds.Right - 580), ($a.Bounds.Top + 40))
+  $f.Text = "ManoSegura | $($Actor.Label) | $($badge.Label)"; $f.TopMost = $true; $f.FormBorderStyle = 'FixedDialog'; $f.ControlBox = $false; $f.ShowInTaskbar = $false
+  $f.StartPosition = 'Manual'; $f.ClientSize = New-Object Drawing.Size(560, 330); $f.BackColor = [Drawing.Color]::FromArgb(24,28,32); $f.ForeColor = [Drawing.Color]::White
+  $f.Location = New-Object Drawing.Point(([Math]::Max($a.WorkingArea.Left, $a.WorkingArea.Right - 580)), ($a.WorkingArea.Top + 24))
+  $rgb = $Actor.Accent.Split(',')
+  $accent = [Drawing.Color]::FromArgb([int]$rgb[0],[int]$rgb[1],[int]$rgb[2])
+  $who = New-Object Windows.Forms.Label; $who.Location = '15,12'; $who.Size = '530,30'; $who.Font = New-Object Drawing.Font('Segoe UI Emoji', 14)
+  $who.ForeColor = $accent; $who.Text = "$(Hand $Actor.Code)  $($Actor.Label)  |  declarado, sin verificar"
+  $what = New-Object Windows.Forms.Label; $what.Location = '15,45'; $what.Size = '530,30'; $what.Font = New-Object Drawing.Font('Segoe UI Emoji', 13)
+  $what.ForeColor = [Drawing.Color]::White; $what.Text = "$(Hand $badge.Code)  $($badge.Label)"
   $lbl = New-Object Windows.Forms.TextBox; $lbl.Multiline = $true; $lbl.ReadOnly = $true; $lbl.ScrollBars = 'Vertical'; $lbl.BorderStyle = 'None'
-  $lbl.BackColor = $f.BackColor; $lbl.ForeColor = [Drawing.Color]::White; $lbl.Location = '15,12'; $lbl.Size = '520,160'; $lbl.Font = New-Object Drawing.Font('Segoe UI', 10)
-  $lbl.Text = "El asistente quiere hacer / The assistant wants to:`r`n$desc`r`n`r`n(Ctrl+Alt+P = PANICO / PANIC)"
-  $chk = New-Object Windows.Forms.CheckBox; $chk.Location = '15,180'; $chk.Size = '280,24'; $chk.Text = 'Modo confianza durante (min):'
-  $num = New-Object Windows.Forms.NumericUpDown; $num.Location = '300,180'; $num.Size = '60,24'; $num.Minimum = 1; $num.Maximum = [int]$Cfg.TrustMaxMinutes; $num.Value = [math]::Min(10, [int]$Cfg.TrustMaxMinutes)
-  if ($NoTrust) { $chk.Enabled = $false; $num.Enabled = $false }
-  $cnt = New-Object Windows.Forms.Label; $cnt.Location = '15,220'; $cnt.Size = '230,24'
-  $ok = New-Object Windows.Forms.Button; $ok.Text = 'Permitir'; $ok.Location = '310,240'; $ok.Size = '110,32'; $ok.BackColor = [Drawing.Color]::FromArgb(61,220,151); $ok.ForeColor = [Drawing.Color]::Black
-  $no = New-Object Windows.Forms.Button; $no.Text = 'Cancelar'; $no.Location = '430,240'; $no.Size = '110,32'; $no.ForeColor = [Drawing.Color]::Black; $no.BackColor = [Drawing.Color]::LightGray
+  $lbl.BackColor = $f.BackColor; $lbl.ForeColor = [Drawing.Color]::White; $lbl.Location = '15,78'; $lbl.Size = '530,136'; $lbl.Font = New-Object Drawing.Font('Segoe UI', 10)
+  $lbl.Text = $desc
+  $chk = New-Object Windows.Forms.CheckBox; $chk.Location = '15,222'; $chk.Size = '280,24'; $chk.Text = 'Modo confianza durante (min):'
+  $num = New-Object Windows.Forms.NumericUpDown; $num.Location = '300,222'; $num.Size = '60,24'; $num.Minimum = 1; $num.Maximum = [int]$Cfg.TrustMaxMinutes; $num.Value = [math]::Min(10, [int]$Cfg.TrustMaxMinutes)
+  if ($NoTrust) { $chk.Enabled = $false; $num.Enabled = $false; $chk.Visible = $false; $num.Visible = $false }
+  $cnt = New-Object Windows.Forms.Label; $cnt.Location = '15,252'; $cnt.Size = '270,24'
+  $panic = New-Object Windows.Forms.Label; $panic.Location = '15,284'; $panic.Size = '225,24'; $panic.Text = 'Ctrl+Alt+P = PANICO / PANIC'
+  $ok = New-Object Windows.Forms.Button; $ok.Text = 'Permitir'; $ok.Location = '310,280'; $ok.Size = '110,32'; $ok.BackColor = [Drawing.Color]::FromArgb(61,220,151); $ok.ForeColor = [Drawing.Color]::Black
+  $no = New-Object Windows.Forms.Button; $no.Text = 'Cancelar'; $no.Location = '430,280'; $no.Size = '110,32'; $no.ForeColor = [Drawing.Color]::Black; $no.BackColor = [Drawing.Color]::LightGray
   $script:res = $false; $script:left = $timeout
   $ok.Add_Click({ $script:res = $true; $f.Close() }); $no.Add_Click({ $f.Close() })
   $tm = New-Object Windows.Forms.Timer; $tm.Interval = 1000
   $tm.Add_Tick({ $script:left--; $cnt.Text = "Se cancela solo en $($script:left) s"; if ($script:left -le 0 -or (Test-Path $DisabledFlag)) { $f.Close() } })
-  $f.Controls.AddRange(@($lbl,$chk,$num,$cnt,$ok,$no)); $f.CancelButton = $no
+  $f.Controls.AddRange(@($who,$what,$lbl,$chk,$num,$cnt,$panic,$ok,$no)); $f.CancelButton = $no
   $cnt.Text = "Se cancela solo en $timeout s"; $f.Add_Shown({ $f.Activate(); $no.Focus() }); $tm.Start()
-  [void]$f.ShowDialog(); $tm.Stop(); $f.Dispose()
+  $trustMinutes = 0
+  try {
+    [void]$f.ShowDialog()
+    if (-not $NoTrust -and $chk.Checked) { $trustMinutes = [int]$num.Value }
+  } finally { $tm.Stop(); $tm.Dispose(); $f.Dispose() }
   if (Test-Path $DisabledFlag) { $script:res = $false }
-  if ($script:res -and $chk.Checked) { (Get-Date).AddMinutes([int]$num.Value).ToString('o') | Set-Content $TrustFile; Log "Usuario activo modo confianza $($num.Value) min" }
-  Log ("{0}: {1}" -f ($(if ($script:res) {'PERMITIDO'} else {'CANCELADO'})), ($desc -replace "`r`n",' | '))
+  if ($script:res -and $trustMinutes -gt 0) { (Get-Date).AddMinutes($trustMinutes).ToString('o') | Set-Content $TrustFile; Log "Usuario activo modo confianza $trustMinutes min" }
+  Log ("{0}: {1}" -f ($(if ($script:res) {'PERMITIDO'} else {'CANCELADO'})), $badge.Label)
   $script:res
 }
 
@@ -216,6 +274,18 @@ function Shot-Rect([Drawing.Rectangle]$r, $path) {
   $bmp = New-Object Drawing.Bitmap($r.Width, $r.Height); $g = [Drawing.Graphics]::FromImage($bmp); $g.CopyFromScreen($r.Location, [Drawing.Point]::Empty, $r.Size); $g.Dispose()
   Save-Bitmap $bmp $path
 }
+function Shot-Window([IntPtr]$h, $path) {
+  $title = Assert-Allowed $h
+  $r = Assert-OnMonitor $h
+  if (-not $script:BatchApproved) {
+    if (-not (Confirm-Action "Capturar la zona visible de esta ventana:`r`n$title" -NoTrust)) { Cancelled 'screenshot' }
+  }
+  Assert-Enabled
+  if ((Assert-Allowed $h) -ne $title) { Fail 'Cambio el titulo de la ventana; no se captura.' }
+  $r = Assert-OnMonitor $h
+  if (-not $DryRun -and [MS2.W]::GetForegroundWindow() -ne $h) { Fail 'La ventana objetivo no esta en primer plano; no se captura.' }
+  Shot-Rect $r $path
+}
 
 # ---------- actions (shared by CLI and batch) ----------
 function Do-Action([string]$c, [string[]]$a) {
@@ -237,12 +307,15 @@ function Do-Action([string]$c, [string[]]$a) {
       switch ($mode) {
         'monitor' { $spec = if ($args2.Count -and $args2[0] -notmatch '\.png$') { $args2[0] } else { "$($Cfg.TargetMonitor)" }
                     $p = @($args2 | Where-Object { $_ -match '\.png$' })[0]; $m = Find-Monitor $spec
+                    if ($script:BatchApproved) { Fail 'Una captura de monitor requiere una solicitud separada.' }
+                    if ($m.DeviceName -ne (Get-TargetMonitor).DeviceName) { Fail 'Ese monitor no es el configurado como objetivo.' }
+                    if (-not (Confirm-Action "Capturar el monitor completo: $($m.DeviceName). Puede incluir otras ventanas." -NoTrust)) { Cancelled 'screenshot monitor' }
+                    Assert-Enabled
                     return "Captura monitor $($m.DeviceName): $(Shot-Rect $m.Bounds $p)" }
         'hwnd'    { if (-not $args2.Count) { Fail 'Uso: screenshot hwnd <hwnd> [ruta.png]' }
                     $h = [IntPtr][int64]$args2[0]; if (-not [MS2.W]::IsWindow($h)) { Fail 'Ese hwnd no existe.' }
-                    [void](Assert-Allowed $h); $r = Assert-OnMonitor $h; return "Captura ventana: $(Shot-Rect $r $args2[1])" }
-        default   { $h = Get-Target; [void](Assert-Allowed $h); $r = Assert-OnMonitor $h
-                    return "Captura: $(Shot-Rect $r $args2[0])  (ventana $($r.Width)x$($r.Height) en $($r.X),$($r.Y))" }
+                    return "Captura ventana: $(Shot-Window $h $args2[1])" }
+        default   { return "Captura: $(Shot-Window (Get-Target) $args2[0])" }
       }
     }
     'click' {
@@ -300,7 +373,7 @@ function Do-Action([string]$c, [string[]]$a) {
 function Read-Steps([string]$src) {
   $json = if ($src -eq '-') { [Console]::In.ReadToEnd() } elseif (Test-Path $src) { Get-Content $src -Raw -Encoding UTF8 } else { $src }
   $obj = $json | ConvertFrom-Json
-  $steps = if ($obj.steps) { @($obj.steps) } else { @($obj) }
+  $steps = if ($null -ne $obj -and $obj -isnot [array] -and $obj.PSObject.Properties['steps']) { @($obj.steps) } else { @($obj) }
   foreach ($s in $steps) {
     $c = "$($s.cmd)".ToLower(); if ($c -notin 'focus','screenshot','click','type','paste','key','scroll','wait') { Fail "Paso no permitido en batch: '$c'" }
     [pscustomobject]@{ Cmd=$c; Args=@($s.args | ForEach-Object { "$_" }) }
@@ -331,7 +404,7 @@ public class MsHot2 : System.Windows.Forms.NativeWindow { public event System.Ev
   'list-windows' { Get-Windows | Format-Table -AutoSize | Out-String -Width 300 }
   'status' {
     $tm = Get-TargetMonitor
-    "ManoSegura $Version"; "Desactivada: $(Test-Path $DisabledFlag)"; "Modo confianza: $(Trust-Active)"; "Monitor objetivo: $($tm.DeviceName) $($tm.Bounds)"; "Capturas: $Shots"
+    "ManoSegura $Version"; "Asistente declarado (sin verificar): $($Actor.Label)"; "Desactivada: $(Test-Path $DisabledFlag)"; "Modo confianza: $(Trust-Active)"; "Monitor objetivo: $($tm.DeviceName) $($tm.Bounds)"; "Capturas: $Shots"
     "Objetivo: $(if (Test-Path $TargetFile) { $h=[IntPtr][int64](Get-Content $TargetFile -Raw).Trim(); "$h  $(Get-Title $h)" } else { '(ninguno)' })"
     $m = $null; "Panico escuchando: $([Threading.Mutex]::TryOpenExisting('Local\ManoSeguraPanic',[ref]$m))" }
   'start-panic' { Ensure-Panic; 'Escucha de panico (Ctrl+Alt+P) activa.' }
@@ -339,11 +412,17 @@ public class MsHot2 : System.Windows.Forms.NativeWindow { public event System.Ev
     if (-not $Rest.Count) { Fail 'Uso: batch <steps.json>' }
     $steps = @(Read-Steps ($Rest -join ' ')); if (-not $steps.Count) { Fail 'Batch vacio.' }
     if ($steps.Count -gt 50) { Fail 'Maximo 50 pasos por batch.' }
+    if (@($steps | Where-Object { $_.Cmd -eq 'screenshot' -and $_.Args.Count -and $_.Args[0] -eq 'monitor' }).Count) {
+      Fail 'Una captura de monitor requiere una solicitud separada.'
+    }
     Assert-Enabled; Ensure-Panic
-    $summary = ($steps | ForEach-Object -Begin { $n = 0 } -Process { $n++; "$n. $($_.Cmd) $(Clip ($_.Args -join ' '))" }) -join "`r`n"
+    $summary = ($steps | ForEach-Object -Begin { $n = 0 } -Process {
+      $n++; $stepBadge = Get-ActionBadge $_.Cmd
+      "$n. $($stepBadge.Label): $(Clip ($_.Args -join ' '))"
+    }) -join "`r`n"
     $needsTarget = @($steps | Where-Object { $_.Cmd -in 'click','type','paste','key','scroll' -or ($_.Cmd -eq 'screenshot' -and -not ($_.Args.Count -and $_.Args[0] -in 'monitor','hwnd')) }).Count -gt 0
     if ($needsTarget -and $steps[0].Cmd -ne 'focus') { $h = Get-Target; $t = Assert-Allowed $h; $summary += "`r`nVentana: $t" }
-    if (-not (Confirm-Action "Ejecutar $($steps.Count) pasos:`r`n$summary")) { Cancelled 'batch' }
+    if (-not (Confirm-Action "Ejecutar solo estos $($steps.Count) pasos:`r`n$summary" -NoTrust)) { Cancelled 'batch' }
     $script:BatchApproved = $true; $i = 0
     foreach ($s in $steps) { $i++; Assert-Enabled; "[$i/$($steps.Count)] $(Do-Action $s.Cmd $s.Args)" }
     Log "HECHO batch $($steps.Count) pasos"; "OK batch ($($steps.Count) pasos)"
@@ -357,7 +436,8 @@ public class MsHot2 : System.Windows.Forms.NativeWindow { public event System.Ev
   { $_ -in 'focus','screenshot','click','type','paste','key','scroll','wait' } { Do-Action $Cmd $Rest }
   default { @"
 ManoSegura $Version - uso / usage:  powershell -NoProfile -ExecutionPolicy Bypass -File ManoSegura.ps1 <comando> [--dry-run]
-  version | monitors | list-windows | status | start-panic
+  version | monitors | list-windows | status | start-panic | legend
+  -Assistant Pi|ChatGPT|Claude|Gemini|Grok|Otro (etiqueta, no permiso)
   focus <hwnd|titulo>                 elegir ventana objetivo (pide permiso)
   screenshot [ruta.png]               captura la ventana objetivo
   screenshot monitor [nombre|n] [ruta.png]   captura un monitor (por defecto el objetivo)

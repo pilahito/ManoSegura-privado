@@ -21,6 +21,8 @@ PowerShell 5.1+, un solo archivo, sin descargas, sin admin. / Single file, no do
 
 ### Seguridad
 - **Permiso por acción**: aparece un diálogo en tu monitor (Permitir / Cancelar; se cancela solo a los 20 s).
+- **Quién y qué**: el diálogo muestra un gesto y color para Pi/ChatGPT, Claude, Gemini o Grok y otro gesto para la acción. El nombre lo declara quien invoca ManoSegura; **no verifica identidad ni concede permisos**.
+- **Un solo aviso por lote**: prepara los pasos de la misma tarea, revisa la lista numerada y aprueba el lote una sola vez. Los lotes y las capturas individuales no usan el modo confianza para saltarse su aviso. Una captura de monitor siempre exige su propio aviso.
 - **Modo confianza**: marca la casilla para permitir sin preguntar durante N minutos (máx. configurable). `trust-off` lo quita.
 - **Pánico `Ctrl+Alt+P`**: mata las acciones en curso, desactiva ManoSegura y borra el modo confianza. Solo tú puedes reactivarla con `enable` (siempre pide confirmación).
 - **Reglas duras en el código (no se desactivan ni con modo confianza)**: rechaza ventanas de **login/contraseña**, **Gmail/correo web**, **X/Twitter** y **pagos/banca** (PayPal, Stripe, checkout, tarjeta, banco, cripto…). Se comprueba antes *y después* de enfocar.
@@ -32,6 +34,7 @@ PowerShell 5.1+, un solo archivo, sin descargas, sin admin. / Single file, no do
 | Comando | Qué hace |
 |---|---|
 | `monitors`, `list-windows`, `status`, `version` | Información |
+| `legend` | Gestos y etiquetas, sin acceder a ninguna ventana |
 | `focus <hwnd\|título>` | Elige ventana objetivo (por hwnd es lo más fiable) |
 | `screenshot [ruta.png]` | Captura la ventana objetivo |
 | `screenshot monitor [nombre\|n] [ruta.png]` | Captura un monitor |
@@ -50,9 +53,26 @@ Añade `--dry-run` (o `MANOSEGURA_DRYRUN=1`) para simular sin tocar nada.
 Cada captura también se copia a `shots\latest.png`. Cambia la carpeta con `ShotsDir`.
 Códigos de salida: `0` OK, `2` rechazado por seguridad/error, `3` cancelado por el usuario.
 
+### Gestos y asistentes
+`-Assistant Pi`, `ChatGPT`, `Claude`, `Gemini` o `Grok` identifica la
+etiqueta que quieres mostrar (también mediante `MANOSEGURA_ASSISTANT`, por
+sesión). Si no hay etiqueta válida, se muestra «Sin identificar».
+👋 Pi/ChatGPT · 👌 Claude · 🤞 Gemini · ✌️ Grok.
+La segunda mano indica qué ocurre: 🖐️ captura · 👆 clic o tecla · ✍️ texto ·
+👇 desplazamiento · 👍 revisión de varios pasos. Los avisos muestran siempre el
+texto además del icono. El registro de aprobación guarda la etiqueta declarada
+y el tipo, no el texto que se mostró en ese aviso.
+
 ---
 
 ## English
+
+The consent dialog shows a caller-declared assistant label and an action
+gesture. Use `-Assistant Pi|ChatGPT|Claude|Gemini|Grok|Otro` or the per-session
+`MANOSEGURA_ASSISTANT` environment variable. This is a label, not authentication.
+Use `legend` to see the meanings without touching any window. Batches ask once
+with a numbered preview; standalone captures always ask, and full-monitor
+captures cannot be included in a batch.
 
 ### Install
 1. Download the zip from [Releases](../../releases) and unzip it.
