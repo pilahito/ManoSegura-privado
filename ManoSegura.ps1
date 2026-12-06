@@ -233,7 +233,12 @@ function Do-Action([string]$c, [string[]]$a) {
       # screenshot [path] | screenshot window [path] | screenshot monitor [name] [path] | screenshot hwnd <hwnd> [path]
       Assert-Enabled
       $mode = if ($a.Count -and $a[0] -in 'window','monitor','hwnd') { $a[0] } else { 'window' }
-      $args2 = if ($a.Count -and $a[0] -in 'window','monitor','hwnd') { @($a | Select-Object -Skip 1) } else { @($a) }
+      $args2 = @()
+      if ($a.Count -and $a[0] -in 'window','monitor','hwnd') {
+        $args2 = @($a | Select-Object -Skip 1)
+      } elseif ($a.Count) {
+        $args2 = @($a)
+      }
       switch ($mode) {
         'monitor' { $spec = if ($args2.Count -and $args2[0] -notmatch '\.png$') { $args2[0] } else { "$($Cfg.TargetMonitor)" }
                     $p = @($args2 | Where-Object { $_ -match '\.png$' })[0]; $m = Find-Monitor $spec
