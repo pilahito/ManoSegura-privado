@@ -1,0 +1,692 @@
+﻿2026-10-16 22:33:22 [37788] CMD: version 
+2026-10-16 22:33:22 [2172] CMD: monitors 
+2026-10-16 22:33:23 [32928] CMD: status 
+2026-11-15 14:50:43 [37320] CMD: monitors 
+2026-11-15 14:50:52 [42352] CMD: list-windows 
+2026-11-15 14:51:52 [39316] CMD: check-title XX532v - Brave
+2026-11-15 14:52:08 [46360] CMD: check-title XX532v - Brave
+2026-11-15 14:52:37 [33972] CMD: focus 69028
+2026-11-15 14:52:40 [33972] PERMITIDO: Elegir como ventana objetivo y traerla al frente: | XX532v - Brave
+2026-11-15 14:53:39 [43184] CMD: screenshot 
+2026-11-15 14:53:39 [43184] EXCEPCION: No se puede indizar en una matriz nula.
+2026-11-15 14:54:22 [33280] CMD: screenshot D:\Tools\ManoSegura\shots\router.png
+2026-11-15 14:54:22 [33280] EXCEPCION: No se puede convertir el argumento "stream", con el valor: "D", para "Save", al tipo "System.IO.Stream": "No se puede convertir el valor "D" al tipo "System.IO.Stream". Error: "Conversión no válida desde 'System.Char' hasta 'System.IO.Stream'.""
+2026-11-15 14:55:57 [39316] CMD: version 
+2026-11-15 14:55:58 [42776] CMD: monitors 
+2026-11-15 14:55:58 [39708] CMD: list-windows 
+2026-11-15 14:56:03 [41920] CMD: focus 69028 [dry-run]
+2026-11-15 14:56:03 [42156] CMD: screenshot  [dry-run]
+2026-11-15 14:56:03 [42156] EXCEPCION: No se puede indizar en una matriz nula.
+2026-11-15 14:56:04 [18544] CMD: check-title XX532v - Brave
+2026-11-15 14:56:05 [17348] CMD: click 100 100 left [dry-run]
+2026-11-15 14:56:05 [45520] CMD: type 192.168.0.20 [dry-run]
+2026-11-15 14:56:14 [48372] CMD: focus 69028
+2026-11-15 14:56:18 [48372] Usuario activo modo confianza 10 min
+2026-11-15 14:56:18 [48372] PERMITIDO: Elegir como ventana objetivo y traerla al frente: | XX532v - Brave
+2026-11-15 14:56:22 [48948] CMD: screenshot 
+2026-11-15 14:56:22 [48948] EXCEPCION: No se puede indizar en una matriz nula.
+2026-11-15 14:56:26 [41020] CMD: screenshot D:\Tools\ManoSegura\shots\brave_inicio.png
+2026-11-15 14:56:26 [41020] EXCEPCION: No se puede convertir el argumento "stream", con el valor: "D", para "Save", al tipo "System.IO.Stream": "No se puede convertir el valor "D" al tipo "System.IO.Stream". Error: "Conversión no válida desde 'System.Char' hasta 'System.IO.Stream'.""
+2026-11-15 14:56:32 [7708] CMD: screenshot window D:\Tools\ManoSegura\shots\brave_inicio.png
+2026-11-15 14:56:32 [7708] EXCEPCION: No se puede convertir el argumento "stream", con el valor: "D", para "Save", al tipo "System.IO.Stream": "No se puede convertir el valor "D" al tipo "System.IO.Stream". Error: "Conversión no válida desde 'System.Char' hasta 'System.IO.Stream'.""
+2026-11-15 14:56:38 [49048] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\brave_inicio.png
+2026-11-15 14:56:38 [49048] Captura D:\Tools\ManoSegura\shots\brave_inicio.png
+2026-11-15 14:56:56 [13084] CMD: click 1594 998 left
+2026-11-15 14:56:56 [30564] CMD: _panic 
+2026-11-15 14:56:57 [13084] AUTO (modo confianza): Clic left en (1594,998) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 14:56:57 [13084] HECHO clic left (1594,998) -> (1594,998)
+2026-11-15 14:56:57 [30564] PANICO: escuchando Ctrl+Alt+P
+2026-11-15 14:57:00 [5632] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tras_add.png
+2026-11-15 14:57:00 [5632] Captura D:\Tools\ManoSegura\shots\tras_add.png
+2026-11-15 14:57:14 [14368] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tras_login.png
+2026-11-15 14:57:14 [14368] Captura D:\Tools\ManoSegura\shots\tras_login.png
+2026-11-15 14:57:27 [44028] CMD: click 1335 177 left
+2026-11-15 14:57:27 [44028] AUTO (modo confianza): Clic left en (1335,177) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 14:57:27 [44028] HECHO clic left (1335,177) -> (1335,177)
+2026-11-15 14:57:29 [30268] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tras_advanced.png
+2026-11-15 14:57:29 [30268] Captura D:\Tools\ManoSegura\shots\tras_advanced.png
+2026-11-15 14:57:39 [23068] CMD: click 911 303 left
+2026-11-15 14:57:39 [23068] AUTO (modo confianza): Clic left en (911,303) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 14:57:40 [23068] HECHO clic left (911,303) -> (911,303)
+2026-11-15 14:57:41 [37336] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tras_network.png
+2026-11-15 14:57:41 [37336] Captura D:\Tools\ManoSegura\shots\tras_network.png
+2026-11-15 14:58:18 [40344] CMD: click 924 442 left
+2026-11-15 14:58:19 [40344] AUTO (modo confianza): Clic left en (924,442) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 14:58:19 [40344] HECHO clic left (924,442) -> (924,442)
+2026-11-15 14:58:20 [41988] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tras_lan.png
+2026-11-15 14:58:21 [41988] Captura D:\Tools\ManoSegura\shots\tras_lan.png
+2026-11-15 14:58:40 [20372] CMD: click 1599 1074 left
+2026-11-15 14:58:40 [20372] AUTO (modo confianza): Clic left en (1599,1074) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 14:58:40 [20372] HECHO clic left (1599,1074) -> (1599,1074)
+2026-11-15 14:58:42 [32824] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tras_add2.png
+2026-11-15 14:58:42 [32824] Captura D:\Tools\ManoSegura\shots\tras_add2.png
+2026-11-15 14:59:15 [48108] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\antes_add3.png
+2026-11-15 14:59:15 [48108] Captura D:\Tools\ManoSegura\shots\antes_add3.png
+2026-11-15 14:59:41 [40884] CMD: click 1378 1190 left
+2026-11-15 14:59:41 [40884] AUTO (modo confianza): Clic left en (1378,1190) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 14:59:41 [40884] HECHO clic left (1378,1190) -> (1378,1190)
+2026-11-15 14:59:44 [33420] CMD: type 1C:4E:A2:59:0B:64
+2026-11-15 14:59:44 [33420] AUTO (modo confianza): Escribir el texto:
+"1C:4E:A2:59:0B:64"
+Ventana: XX532v - Brave
+2026-11-15 14:59:45 [33420] HECHO escribir 17 caracteres
+2026-11-15 14:59:48 [42844] CMD: click 1378 1222 left
+2026-11-15 14:59:48 [42844] AUTO (modo confianza): Clic left en (1378,1222) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 14:59:48 [42844] HECHO clic left (1378,1222) -> (1378,1222)
+2026-11-15 14:59:51 [400] CMD: type 192.168.0.20
+2026-11-15 14:59:51 [400] AUTO (modo confianza): Escribir el texto:
+"192.168.0.20"
+Ventana: XX532v - Brave
+2026-11-15 14:59:52 [400] HECHO escribir 12 caracteres
+2026-11-15 14:59:55 [36500] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\res1_antes_ok.png
+2026-11-15 14:59:55 [36500] Captura D:\Tools\ManoSegura\shots\res1_antes_ok.png
+2026-11-15 15:00:15 [37796] CMD: click 1322 1190 left
+2026-11-15 15:00:15 [37796] AUTO (modo confianza): Clic left en (1322,1190) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:00:15 [37796] HECHO clic left (1322,1190) -> (1322,1190)
+2026-11-15 15:00:18 [29840] CMD: type 1C
+2026-11-15 15:00:18 [29840] AUTO (modo confianza): Escribir el texto:
+"1C"
+Ventana: XX532v - Brave
+2026-11-15 15:00:18 [29840] HECHO escribir 2 caracteres
+2026-11-15 15:00:21 [12028] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\mac_casilla1.png
+2026-11-15 15:00:21 [12028] Captura D:\Tools\ManoSegura\shots\mac_casilla1.png
+2026-11-15 15:00:56 [30476] CMD: click 1507 1190 left
+2026-11-15 15:00:56 [30476] AUTO (modo confianza): Clic left en (1507,1190) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:00:56 [30476] HECHO clic left (1507,1190) -> (1507,1190)
+2026-11-15 15:00:59 [38916] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tras_scan.png
+2026-11-15 15:01:00 [38916] Captura D:\Tools\ManoSegura\shots\tras_scan.png
+2026-11-15 15:01:14 [38520] CMD: click 1434 947 left
+2026-11-15 15:01:14 [38520] AUTO (modo confianza): Clic left en (1434,947) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:01:14 [38520] HECHO clic left (1434,947) -> (1434,947)
+2026-11-15 15:01:16 [16412] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\scan_p2.png
+2026-11-15 15:01:16 [16412] Captura D:\Tools\ManoSegura\shots\scan_p2.png
+2026-11-15 15:01:44 [27716] CMD: click 1436 682 left
+2026-11-15 15:01:45 [27716] AUTO (modo confianza): Clic left en (1436,682) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:01:45 [27716] HECHO clic left (1436,682) -> (1436,682)
+2026-11-15 15:01:46 [16808] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tras_mas_huerto.png
+2026-11-15 15:01:47 [16808] Captura D:\Tools\ManoSegura\shots\tras_mas_huerto.png
+2026-11-15 15:01:51 [47644] CMD: click 1605 1203 left
+2026-11-15 15:01:51 [47644] AUTO (modo confianza): Clic left en (1605,1203) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:01:51 [47644] HECHO clic left (1605,1203) -> (1605,1203)
+2026-11-15 15:01:53 [936] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tras_ok_res1.png
+2026-11-15 15:01:53 [936] Captura D:\Tools\ManoSegura\shots\tras_ok_res1.png
+2026-11-15 15:01:59 [30608] CMD: click 1599 1074 left
+2026-11-15 15:02:01 [30608] AUTO (modo confianza): Clic left en (1599,1074) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:02:01 [30608] HECHO clic left (1599,1074) -> (1599,1074)
+2026-11-15 15:02:02 [32404] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\res2_form.png
+2026-11-15 15:02:02 [32404] Captura D:\Tools\ManoSegura\shots\res2_form.png
+2026-11-15 15:02:10 [38288] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\res2_form_b.png
+2026-11-15 15:02:11 [38288] Captura D:\Tools\ManoSegura\shots\res2_form_b.png
+2026-11-15 15:02:17 [43428] CMD: click 1599 1074 left
+2026-11-15 15:02:17 [43428] AUTO (modo confianza): Clic left en (1599,1074) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:02:17 [43428] HECHO clic left (1599,1074) -> (1599,1074)
+2026-11-15 15:02:21 [45288] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\res2_form_c.png
+2026-11-15 15:02:21 [45288] Captura D:\Tools\ManoSegura\shots\res2_form_c.png
+2026-11-15 15:05:42 [38680] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\estado_actual.png
+2026-11-15 15:05:42 [38680] Captura D:\Tools\ManoSegura\shots\estado_actual.png
+2026-11-15 15:05:48 [46484] CMD: click 1599 1074 left
+2026-11-15 15:05:48 [46484] AUTO (modo confianza): Clic left en (1599,1074) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:05:48 [46484] HECHO clic left (1599,1074) -> (1599,1074)
+2026-11-15 15:05:52 [37740] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\res2_abierto.png
+2026-11-15 15:05:52 [37740] Captura D:\Tools\ManoSegura\shots\res2_abierto.png
+2026-11-15 15:06:01 [33012] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\res2_abierto_b.png
+2026-11-15 15:06:01 [33012] Captura D:\Tools\ManoSegura\shots\res2_abierto_b.png
+2026-11-15 15:06:59 [30196] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\antes_add_r2.png
+2026-11-15 15:06:59 [30196] Captura D:\Tools\ManoSegura\shots\antes_add_r2.png
+2026-11-15 15:07:04 [35732] CMD: click 1599 1074 left
+2026-11-15 15:07:12 [35732] Usuario activo modo confianza 60 min
+2026-11-15 15:07:12 [35732] PERMITIDO: Clic left en (1599,1074) de la ventana | Ventana: XX532v - Brave
+2026-11-15 15:07:12 [35732] HECHO clic left (1599,1074) -> (1599,1074)
+2026-11-15 15:07:17 [20076] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r2_tras_add.png
+2026-11-15 15:07:17 [20076] Captura D:\Tools\ManoSegura\shots\r2_tras_add.png
+2026-11-15 15:08:27 [37548] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\sigue_estado.png
+2026-11-15 15:08:27 [37548] Captura D:\Tools\ManoSegura\shots\sigue_estado.png
+2026-11-15 15:08:34 [43388] CMD: click 1434 947 left
+2026-11-15 15:08:34 [43388] AUTO (modo confianza): Clic left en (1434,947) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:08:35 [43388] HECHO clic left (1434,947) -> (1434,947)
+2026-11-15 15:08:38 [44296] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\scan_p2_r2.png
+2026-11-15 15:08:38 [44296] Captura D:\Tools\ManoSegura\shots\scan_p2_r2.png
+2026-11-15 15:08:45 [46072] CMD: click 1436 834 left
+2026-11-15 15:08:45 [46072] AUTO (modo confianza): Clic left en (1436,834) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:08:45 [46072] HECHO clic left (1436,834) -> (1436,834)
+2026-11-15 15:08:49 [24760] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r2_plus.png
+2026-11-15 15:08:49 [24760] Captura D:\Tools\ManoSegura\shots\r2_plus.png
+2026-11-15 15:08:55 [48488] CMD: click 1605 1243 left
+2026-11-15 15:08:55 [48488] AUTO (modo confianza): Clic left en (1605,1243) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:08:55 [48488] HECHO clic left (1605,1243) -> (1605,1243)
+2026-11-15 15:08:59 [47924] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r2_ok.png
+2026-11-15 15:08:59 [47924] Captura D:\Tools\ManoSegura\shots\r2_ok.png
+2026-11-15 15:09:06 [34300] CMD: click 1599 1074 left
+2026-11-15 15:09:06 [34300] AUTO (modo confianza): Clic left en (1599,1074) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:09:06 [34300] HECHO clic left (1599,1074) -> (1599,1074)
+2026-11-15 15:09:11 [40008] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_add.png
+2026-11-15 15:09:11 [40008] Captura D:\Tools\ManoSegura\shots\r3_add.png
+2026-11-15 15:09:19 [47332] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_add_b.png
+2026-11-15 15:09:20 [47332] Captura D:\Tools\ManoSegura\shots\r3_add_b.png
+2026-11-15 15:09:26 [42620] CMD: click 1599 1074 left
+2026-11-15 15:09:26 [42620] AUTO (modo confianza): Clic left en (1599,1074) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:09:26 [42620] HECHO clic left (1599,1074) -> (1599,1074)
+2026-11-15 15:09:30 [37020] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_add_c.png
+2026-11-15 15:09:31 [37020] Captura D:\Tools\ManoSegura\shots\r3_add_c.png
+2026-11-15 15:10:42 [18424] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tras_recarga.png
+2026-11-15 15:10:42 [18424] Captura D:\Tools\ManoSegura\shots\tras_recarga.png
+2026-11-15 15:10:48 [36072] CMD: click 1599 1074 left
+2026-11-15 15:10:48 [36072] AUTO (modo confianza): Clic left en (1599,1074) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:10:48 [36072] HECHO clic left (1599,1074) -> (1599,1074)
+2026-11-15 15:10:53 [33864] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_form_ok.png
+2026-11-15 15:10:53 [33864] Captura D:\Tools\ManoSegura\shots\r3_form_ok.png
+2026-11-15 15:11:02 [36964] CMD: click 300 600 left
+2026-11-15 15:11:02 [36964] AUTO (modo confianza): Clic left en (300,600) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:11:02 [36964] HECHO clic left (300,600) -> (300,600)
+2026-11-15 15:11:06 [28712] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_tras_neutro.png
+2026-11-15 15:11:06 [28712] Captura D:\Tools\ManoSegura\shots\r3_tras_neutro.png
+2026-11-15 15:11:12 [47948] CMD: click 1599 1074 left
+2026-11-15 15:11:12 [47948] AUTO (modo confianza): Clic left en (1599,1074) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:11:12 [47948] HECHO clic left (1599,1074) -> (1599,1074)
+2026-11-15 15:11:16 [48284] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_form_d.png
+2026-11-15 15:11:16 [48284] Captura D:\Tools\ManoSegura\shots\r3_form_d.png
+2026-11-15 15:11:38 [19528] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\prueba_otra.png
+2026-11-15 15:11:38 [19528] Captura D:\Tools\ManoSegura\shots\prueba_otra.png
+2026-11-15 15:11:43 [45376] CMD: click 1599 1074 left
+2026-11-15 15:11:43 [45376] AUTO (modo confianza): Clic left en (1599,1074) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:11:43 [45376] HECHO clic left (1599,1074) -> (1599,1074)
+2026-11-15 15:11:47 [45048] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\prueba_add_res3.png
+2026-11-15 15:11:47 [45048] Captura D:\Tools\ManoSegura\shots\prueba_add_res3.png
+2026-11-15 15:14:41 [33708] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\sigue_flojo.png
+2026-11-15 15:14:41 [33708] Captura D:\Tools\ManoSegura\shots\sigue_flojo.png
+2026-11-15 15:14:51 [48188] CMD: scroll -2 1900 900
+2026-11-15 15:14:51 [48188] AUTO (modo confianza): Desplazar 2 pasos hacia abajo en (1900,900)
+Ventana: XX532v - Brave
+2026-11-15 15:14:51 [48188] HECHO scroll -2
+2026-11-15 15:14:55 [38660] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tras_scroll.png
+2026-11-15 15:14:55 [38660] Captura D:\Tools\ManoSegura\shots\tras_scroll.png
+2026-11-15 15:15:03 [34012] CMD: click 1599 1033 left
+2026-11-15 15:15:03 [34012] AUTO (modo confianza): Clic left en (1599,1033) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:15:03 [34012] HECHO clic left (1599,1033) -> (1599,1033)
+2026-11-15 15:15:04 [45016] CMD: scroll -2 1900 900
+2026-11-15 15:15:04 [45016] AUTO (modo confianza): Desplazar 2 pasos hacia abajo en (1900,900)
+Ventana: XX532v - Brave
+2026-11-15 15:15:05 [45016] HECHO scroll -2
+2026-11-15 15:15:06 [25704] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_add_scroll.png
+2026-11-15 15:15:06 [25704] Captura D:\Tools\ManoSegura\shots\r3_add_scroll.png
+2026-11-15 15:28:02 [47144] CMD: key ctrl+t
+2026-11-15 15:28:03 [47144] AUTO (modo confianza): Pulsar teclas: ctrl+t
+Ventana: XX532v - Brave
+2026-11-15 15:28:03 [47144] HECHO tecla ctrl+t
+2026-11-15 15:28:06 [34060] CMD: type 192.168.1.1
+2026-11-15 15:28:06 [34060] AUTO (modo confianza): Escribir el texto:
+"192.168.1.1"
+Ventana: Nueva pestaña - Brave
+2026-11-15 15:28:07 [34060] HECHO escribir 11 caracteres
+2026-11-15 15:28:11 [32432] CMD: key enter
+2026-11-15 15:28:11 [32432] AUTO (modo confianza): Pulsar teclas: enter
+Ventana: Nueva pestaña - Brave
+2026-11-15 15:28:11 [32432] HECHO tecla enter
+2026-11-15 15:28:17 [40604] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_inicio.png
+2026-11-15 15:28:17 [40604] Captura D:\Tools\ManoSegura\shots\asus_inicio.png
+2026-11-15 15:28:39 [34184] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_dentro.png
+2026-11-15 15:28:39 [34184] Captura D:\Tools\ManoSegura\shots\asus_dentro.png
+2026-11-15 15:28:58 [32464] CMD: click 855 631 left
+2026-11-15 15:28:58 [32464] AUTO (modo confianza): Clic left en (855,631) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Mapa de la red - Brave
+2026-11-15 15:28:58 [32464] HECHO clic left (855,631) -> (855,631)
+2026-11-15 15:29:03 [27496] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_lan.png
+2026-11-15 15:29:03 [27496] Captura D:\Tools\ManoSegura\shots\asus_lan.png
+2026-11-15 15:29:24 [26412] CMD: click 1171 246 left
+2026-11-15 15:29:24 [26412] AUTO (modo confianza): Clic left en (1171,246) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Dirección IP LAN - Brave
+2026-11-15 15:29:24 [26412] HECHO clic left (1171,246) -> (1171,246)
+2026-11-15 15:29:29 [29284] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_dhcp.png
+2026-11-15 15:29:29 [29284] Captura D:\Tools\ManoSegura\shots\asus_dhcp.png
+2026-11-15 15:29:56 [40160] CMD: click 1344 730 left
+2026-11-15 15:29:56 [40160] AUTO (modo confianza): Clic left en (1344,730) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor DHCP - Brave
+2026-11-15 15:29:56 [40160] HECHO clic left (1344,730) -> (1344,730)
+2026-11-15 15:29:58 [10296] CMD: type 192.168.1.250
+2026-11-15 15:29:58 [10296] AUTO (modo confianza): Escribir el texto:
+"192.168.1.250"
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor DHCP - Brave
+2026-11-15 15:29:58 [10296] HECHO escribir 13 caracteres
+2026-11-15 15:30:01 [46188] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_dns1.png
+2026-11-15 15:30:01 [46188] Captura D:\Tools\ManoSegura\shots\asus_dns1.png
+2026-11-15 15:30:22 [30232] CMD: click 1380 1137 left
+2026-11-15 15:30:22 [30232] AUTO (modo confianza): Clic left en (1380,1137) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor DHCP - Brave
+2026-11-15 15:30:22 [30232] HECHO clic left (1380,1137) -> (1380,1137)
+2026-11-15 15:30:33 [48000] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_aplicado.png
+2026-11-15 15:30:33 [48000] Captura D:\Tools\ManoSegura\shots\asus_aplicado.png
+2026-11-15 15:31:23 [36600] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_aplicado2.png
+2026-11-15 15:31:23 [36600] Captura D:\Tools\ManoSegura\shots\asus_aplicado2.png
+2026-11-15 15:31:36 [47188] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_final.png
+2026-11-15 15:31:37 [47188] Captura D:\Tools\ManoSegura\shots\asus_final.png
+2026-11-15 15:47:02 [36148] CMD: key ctrl+3
+2026-11-15 15:47:02 [36148] AUTO (modo confianza): Pulsar teclas: ctrl+3
+Ventana: Releases · pi-hole/docker-pi-hole - Brave
+2026-11-15 15:47:03 [36148] HECHO tecla ctrl+3
+2026-11-15 15:47:06 [4328] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_tab.png
+2026-11-15 15:47:06 [4328] Captura D:\Tools\ManoSegura\shots\tp_tab.png
+2026-11-15 15:47:29 [38908] CMD: key ctrl+4
+2026-11-15 15:47:29 [38908] AUTO (modo confianza): Pulsar teclas: ctrl+4
+Ventana: XX532v - Brave
+2026-11-15 15:47:29 [38908] HECHO tecla ctrl+4
+2026-11-15 15:47:33 [45712] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_tab.png
+2026-11-15 15:47:33 [45712] Captura D:\Tools\ManoSegura\shots\asus_tab.png
+2026-11-15 15:48:50 [36824] CMD: click 858 680 left
+2026-11-15 15:48:50 [36824] AUTO (modo confianza): Clic left en (858,680) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor DHCP - Brave
+2026-11-15 15:48:50 [36824] HECHO clic left (858,680) -> (858,680)
+2026-11-15 15:48:55 [43788] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_wan.png
+2026-11-15 15:48:55 [43788] Captura D:\Tools\ManoSegura\shots\asus_wan.png
+2026-11-15 15:49:49 [44188] CMD: click 1403 246 left
+2026-11-15 15:49:49 [44188] AUTO (modo confianza): Clic left en (1403,246) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Conexión a Internet - Brave
+2026-11-15 15:49:49 [44188] HECHO clic left (1403,246) -> (1403,246)
+2026-11-15 15:49:54 [49140] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_vs.png
+2026-11-15 15:49:54 [49140] Captura D:\Tools\ManoSegura\shots\asus_vs.png
+2026-11-15 15:50:28 [12912] CMD: click 1380 980 left
+2026-11-15 15:50:28 [12912] AUTO (modo confianza): Clic left en (1380,980) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:50:28 [12912] HECHO clic left (1380,980) -> (1380,980)
+2026-11-15 15:50:32 [41116] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_vs_add.png
+2026-11-15 15:50:32 [41116] Captura D:\Tools\ManoSegura\shots\asus_vs_add.png
+2026-11-15 15:50:46 [45120] CMD: click 1395 389 left
+2026-11-15 15:50:46 [45120] AUTO (modo confianza): Clic left en (1395,389) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:50:46 [45120] HECHO clic left (1395,389) -> (1395,389)
+2026-11-15 15:50:50 [45996] CMD: type Pihole-DNS
+2026-11-15 15:50:50 [45996] AUTO (modo confianza): Escribir el texto:
+"Pihole-DNS"
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:50:50 [45996] HECHO escribir 10 caracteres
+2026-11-15 15:50:54 [47236] CMD: key tab
+2026-11-15 15:50:54 [47236] AUTO (modo confianza): Pulsar teclas: tab
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:50:54 [47236] HECHO tecla tab
+2026-11-15 15:50:58 [48204] CMD: type B
+2026-11-15 15:50:58 [48204] AUTO (modo confianza): Escribir el texto:
+"B"
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:50:58 [48204] HECHO escribir 1 caracteres
+2026-11-15 15:51:01 [37616] CMD: key tab
+2026-11-15 15:51:01 [37616] AUTO (modo confianza): Pulsar teclas: tab
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:51:01 [37616] HECHO tecla tab
+2026-11-15 15:51:04 [12100] CMD: type 53
+2026-11-15 15:51:04 [12100] AUTO (modo confianza): Escribir el texto:
+"53"
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:51:05 [12100] HECHO escribir 2 caracteres
+2026-11-15 15:51:08 [26476] CMD: key tab
+2026-11-15 15:51:08 [26476] AUTO (modo confianza): Pulsar teclas: tab
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:51:08 [26476] HECHO tecla tab
+2026-11-15 15:51:11 [43216] CMD: type 53
+2026-11-15 15:51:11 [43216] AUTO (modo confianza): Escribir el texto:
+"53"
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:51:11 [43216] HECHO escribir 2 caracteres
+2026-11-15 15:51:14 [32840] CMD: key tab
+2026-11-15 15:51:15 [32840] AUTO (modo confianza): Pulsar teclas: tab
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:51:15 [32840] HECHO tecla tab
+2026-11-15 15:51:18 [48988] CMD: type 192.168.1.250
+2026-11-15 15:51:18 [48988] AUTO (modo confianza): Escribir el texto:
+"192.168.1.250"
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:51:18 [48988] HECHO escribir 13 caracteres
+2026-11-15 15:51:21 [1524] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_form_lleno.png
+2026-11-15 15:51:21 [1524] Captura D:\Tools\ManoSegura\shots\asus_form_lleno.png
+2026-11-15 15:51:31 [29432] CMD: click 1303 507 left
+2026-11-15 15:51:31 [29432] AUTO (modo confianza): Clic left en (1303,507) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:51:31 [29432] HECHO clic left (1303,507) -> (1303,507)
+2026-11-15 15:51:35 [45872] CMD: key ctrl+a
+2026-11-15 15:51:35 [45872] AUTO (modo confianza): Pulsar teclas: ctrl+a
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:51:35 [45872] HECHO tecla ctrl+a
+2026-11-15 15:51:38 [44796] CMD: type 53
+2026-11-15 15:51:38 [44796] AUTO (modo confianza): Escribir el texto:
+"53"
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:51:38 [44796] HECHO escribir 2 caracteres
+2026-11-15 15:51:42 [15052] CMD: click 1380 545 left
+2026-11-15 15:51:42 [15052] AUTO (modo confianza): Clic left en (1380,545) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:51:43 [15052] HECHO clic left (1380,545) -> (1380,545)
+2026-11-15 15:51:46 [13692] CMD: type 192.168.1.250
+2026-11-15 15:51:46 [13692] AUTO (modo confianza): Escribir el texto:
+"192.168.1.250"
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:51:46 [13692] HECHO escribir 13 caracteres
+2026-11-15 15:51:49 [3604] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_form_lleno2.png
+2026-11-15 15:51:49 [3604] Captura D:\Tools\ManoSegura\shots\asus_form_lleno2.png
+2026-11-15 15:52:18 [42992] CMD: click 1414 786 left
+2026-11-15 15:52:18 [42992] AUTO (modo confianza): Clic left en (1414,786) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:52:18 [42992] HECHO clic left (1414,786) -> (1414,786)
+2026-11-15 15:52:26 [10408] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_vs_acepta.png
+2026-11-15 15:52:26 [10408] Captura D:\Tools\ManoSegura\shots\asus_vs_acepta.png
+2026-11-15 15:53:34 [26172] CMD: key ctrl+3
+2026-11-15 15:53:34 [26172] AUTO (modo confianza): Pulsar teclas: ctrl+3
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Servidor virtual - Brave
+2026-11-15 15:53:34 [26172] HECHO tecla ctrl+3
+2026-11-15 15:53:38 [48392] CMD: click 1420 391 left
+2026-11-15 15:53:38 [48392] AUTO (modo confianza): Clic left en (1420,391) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:53:38 [48392] HECHO clic left (1420,391) -> (1420,391)
+2026-11-15 15:53:45 [7428] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_tras_clic_erroneo.png
+2026-11-15 15:53:45 [7428] Captura D:\Tools\ManoSegura\shots\tp_tras_clic_erroneo.png
+2026-11-15 15:53:52 [43620] CMD: click 919 357 left
+2026-11-15 15:53:52 [43620] AUTO (modo confianza): Clic left en (919,357) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:53:52 [43620] HECHO clic left (919,357) -> (919,357)
+2026-11-15 15:53:57 [44144] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_xpon.png
+2026-11-15 15:53:57 [44144] Captura D:\Tools\ManoSegura\shots\tp_xpon.png
+2026-11-15 15:54:18 [47148] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_dentro.png
+2026-11-15 15:54:18 [47148] Captura D:\Tools\ManoSegura\shots\tp_dentro.png
+2026-11-15 15:54:41 [45140] CMD: click 1336 177 left
+2026-11-15 15:54:41 [45140] AUTO (modo confianza): Clic left en (1336,177) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:54:41 [45140] HECHO clic left (1336,177) -> (1336,177)
+2026-11-15 15:54:46 [39196] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_adv.png
+2026-11-15 15:54:46 [39196] Captura D:\Tools\ManoSegura\shots\tp_adv.png
+2026-11-15 15:55:59 [9292] CMD: click 911 305 left
+2026-11-15 15:55:59 [9292] AUTO (modo confianza): Clic left en (911,305) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:55:59 [9292] HECHO clic left (911,305) -> (911,305)
+2026-11-15 15:56:03 [44568] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_net.png
+2026-11-15 15:56:03 [44568] Captura D:\Tools\ManoSegura\shots\tp_net.png
+2026-11-15 15:56:10 [47896] CMD: click 919 357 left
+2026-11-15 15:56:10 [47896] AUTO (modo confianza): Clic left en (919,357) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:56:10 [47896] HECHO clic left (919,357) -> (919,357)
+2026-11-15 15:56:15 [20060] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_xpon2.png
+2026-11-15 15:56:15 [20060] Captura D:\Tools\ManoSegura\shots\tp_xpon2.png
+2026-11-15 15:58:23 [35784] CMD: click 911 904 left
+2026-11-15 15:58:23 [35784] AUTO (modo confianza): Clic left en (911,904) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:58:23 [35784] HECHO clic left (911,904) -> (911,904)
+2026-11-15 15:58:28 [36792] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_sec.png
+2026-11-15 15:58:28 [36792] Captura D:\Tools\ManoSegura\shots\tp_sec.png
+2026-11-15 15:58:36 [45408] CMD: click 931 957 left
+2026-11-15 15:58:36 [45408] AUTO (modo confianza): Clic left en (931,957) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 15:58:36 [45408] HECHO clic left (931,957) -> (931,957)
+2026-11-15 15:58:41 [39568] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_dos.png
+2026-11-15 15:58:41 [39568] Captura D:\Tools\ManoSegura\shots\tp_dos.png
+2026-11-15 16:00:03 [45640] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\dos_antes.png
+2026-11-15 16:00:03 [45640] Captura D:\Tools\ManoSegura\shots\dos_antes.png
+2026-11-15 16:00:14 [28072] CMD: click 1307 406 left
+2026-11-15 16:00:14 [28072] AUTO (modo confianza): Clic left en (1307,406) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:00:14 [28072] HECHO clic left (1307,406) -> (1307,406)
+2026-11-15 16:00:17 [42036] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\dos_toggle.png
+2026-11-15 16:00:17 [42036] Captura D:\Tools\ManoSegura\shots\dos_toggle.png
+2026-11-15 16:01:25 [43500] CMD: click 1391 753 left
+2026-11-15 16:01:25 [43500] AUTO (modo confianza): Clic left en (1391,753) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:01:26 [43500] HECHO clic left (1391,753) -> (1391,753)
+2026-11-15 16:01:29 [45352] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\dos_no.png
+2026-11-15 16:01:29 [45352] Captura D:\Tools\ManoSegura\shots\dos_no.png
+2026-11-15 16:01:37 [36504] CMD: click 911 305 left
+2026-11-15 16:01:37 [36504] AUTO (modo confianza): Clic left en (911,305) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:01:38 [36504] HECHO clic left (911,305) -> (911,305)
+2026-11-15 16:01:42 [34120] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_net2.png
+2026-11-15 16:01:42 [34120] Captura D:\Tools\ManoSegura\shots\tp_net2.png
+2026-11-15 16:01:49 [17348] CMD: click 923 443 left
+2026-11-15 16:01:49 [17348] AUTO (modo confianza): Clic left en (923,443) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:01:49 [17348] HECHO clic left (923,443) -> (923,443)
+2026-11-15 16:01:55 [19888] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_lan3.png
+2026-11-15 16:01:55 [19888] Captura D:\Tools\ManoSegura\shots\tp_lan3.png
+2026-11-15 16:02:04 [34436] CMD: click 1601 1075 left
+2026-11-15 16:02:04 [34436] AUTO (modo confianza): Clic left en (1601,1075) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:02:04 [34436] HECHO clic left (1601,1075) -> (1601,1075)
+2026-11-15 16:02:10 [37828] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_add_nuevo.png
+2026-11-15 16:02:10 [37828] Captura D:\Tools\ManoSegura\shots\r3_add_nuevo.png
+2026-11-15 16:02:18 [46096] CMD: click 1508 1190 left
+2026-11-15 16:02:18 [46096] AUTO (modo confianza): Clic left en (1508,1190) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:02:18 [46096] HECHO clic left (1508,1190) -> (1508,1190)
+2026-11-15 16:02:23 [42324] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_scan.png
+2026-11-15 16:02:23 [42324] Captura D:\Tools\ManoSegura\shots\r3_scan.png
+2026-11-15 16:02:30 [35956] CMD: click 1434 948 left
+2026-11-15 16:02:30 [35956] AUTO (modo confianza): Clic left en (1434,948) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:02:30 [35956] HECHO clic left (1434,948) -> (1434,948)
+2026-11-15 16:02:34 [10976] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_scan_p2.png
+2026-11-15 16:02:34 [10976] Captura D:\Tools\ManoSegura\shots\r3_scan_p2.png
+2026-11-15 16:02:43 [36128] CMD: click 1436 721 left
+2026-11-15 16:02:44 [36128] AUTO (modo confianza): Clic left en (1436,721) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:02:44 [36128] HECHO clic left (1436,721) -> (1436,721)
+2026-11-15 16:02:47 [47032] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_filled.png
+2026-11-15 16:02:47 [47032] Captura D:\Tools\ManoSegura\shots\r3_filled.png
+2026-11-15 16:02:57 [14004] CMD: click 1605 1292 left
+2026-11-15 16:02:57 [14004] AUTO (modo confianza): Clic left en (1605,1292) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:02:57 [14004] HECHO clic left (1605,1292) -> (1605,1292)
+2026-11-15 16:03:03 [35908] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r3_ok.png
+2026-11-15 16:03:03 [35908] Captura D:\Tools\ManoSegura\shots\r3_ok.png
+2026-11-15 16:03:15 [32596] CMD: click 1601 1075 left
+2026-11-15 16:03:16 [32596] AUTO (modo confianza): Clic left en (1601,1075) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:03:16 [32596] HECHO clic left (1601,1075) -> (1601,1075)
+2026-11-15 16:03:22 [28712] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r4_add.png
+2026-11-15 16:03:22 [28712] Captura D:\Tools\ManoSegura\shots\r4_add.png
+2026-11-15 16:03:29 [45796] CMD: click 1508 1190 left
+2026-11-15 16:03:29 [45796] AUTO (modo confianza): Clic left en (1508,1190) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:03:30 [45796] HECHO clic left (1508,1190) -> (1508,1190)
+2026-11-15 16:03:34 [18600] CMD: click 1434 948 left
+2026-11-15 16:03:34 [18600] AUTO (modo confianza): Clic left en (1434,948) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:03:34 [18600] HECHO clic left (1434,948) -> (1434,948)
+2026-11-15 16:03:38 [36528] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r4_scan_p2.png
+2026-11-15 16:03:38 [36528] Captura D:\Tools\ManoSegura\shots\r4_scan_p2.png
+2026-11-15 16:03:45 [24904] CMD: click 1436 796 left
+2026-11-15 16:03:45 [24904] AUTO (modo confianza): Clic left en (1436,796) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:03:45 [24904] HECHO clic left (1436,796) -> (1436,796)
+2026-11-15 16:03:49 [32964] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r4_filled.png
+2026-11-15 16:03:49 [32964] Captura D:\Tools\ManoSegura\shots\r4_filled.png
+2026-11-15 16:04:04 [8404] CMD: click 1605 1292 left
+2026-11-15 16:04:04 [8404] AUTO (modo confianza): Clic left en (1605,1292) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:04:04 [8404] HECHO clic left (1605,1292) -> (1605,1292)
+2026-11-15 16:04:10 [46316] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r4_ok.png
+2026-11-15 16:04:10 [46316] Captura D:\Tools\ManoSegura\shots\r4_ok.png
+2026-11-15 16:04:22 [11892] CMD: click 1601 1075 left
+2026-11-15 16:04:22 [11892] AUTO (modo confianza): Clic left en (1601,1075) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:04:22 [11892] HECHO clic left (1601,1075) -> (1601,1075)
+2026-11-15 16:04:28 [39656] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r5_add.png
+2026-11-15 16:04:28 [39656] Captura D:\Tools\ManoSegura\shots\r5_add.png
+2026-11-15 16:04:35 [13708] CMD: click 1508 1190 left
+2026-11-15 16:04:35 [13708] AUTO (modo confianza): Clic left en (1508,1190) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:04:35 [13708] HECHO clic left (1508,1190) -> (1508,1190)
+2026-11-15 16:04:40 [47072] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r5_scan.png
+2026-11-15 16:04:40 [47072] Captura D:\Tools\ManoSegura\shots\r5_scan.png
+2026-11-15 16:04:49 [34712] CMD: click 1436 796 left
+2026-11-15 16:04:49 [34712] AUTO (modo confianza): Clic left en (1436,796) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:04:50 [34712] HECHO clic left (1436,796) -> (1436,796)
+2026-11-15 16:04:53 [42144] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r5_filled.png
+2026-11-15 16:04:53 [42144] Captura D:\Tools\ManoSegura\shots\r5_filled.png
+2026-11-15 16:05:02 [42116] CMD: click 1605 1292 left
+2026-11-15 16:05:02 [42116] AUTO (modo confianza): Clic left en (1605,1292) de la ventana
+Ventana: XX532v - Brave
+2026-11-15 16:05:02 [42116] HECHO clic left (1605,1292) -> (1605,1292)
+2026-11-15 16:05:08 [34704] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\r5_ok.png
+2026-11-15 16:05:08 [34704] Captura D:\Tools\ManoSegura\shots\r5_ok.png
+2026-11-15 16:07:53 [45116] CMD: click 929 698 left
+2026-11-15 16:08:04 [45116] Usuario activo modo confianza 23 min
+2026-11-15 16:08:04 [45116] PERMITIDO: Clic left en (929,698) de la ventana | Ventana: XX532v - Brave
+2026-11-15 16:08:04 [45116] HECHO clic left (929,698) -> (929,698)
+2026-11-15 16:08:16 [36868] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_vs.png
+2026-11-15 16:08:17 [36868] Captura D:\Tools\ManoSegura\shots\tp_vs.png
+2026-11-15 16:40:16 [31780] CMD: click 919 357 left
+2026-11-15 16:40:37 [31780] CANCELADO: Clic left en (919,357) de la ventana | Ventana: Pi-hole 84597ffa941d - Brave
+2026-11-15 16:40:37 [31780] CANCELADO: Clic left en (919,357) de la ventana
+2026-11-15 16:40:42 [38884] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tp_xpon3.png
+2026-11-15 16:40:43 [38884] Captura D:\Tools\ManoSegura\shots\tp_xpon3.png
+2026-11-17 16:24:49 [37188] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\routers_ahora.png
+2026-11-17 16:24:50 [37188] Captura D:\Tools\ManoSegura\shots\routers_ahora.png
+2026-11-17 16:25:32 [40808] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\routers_actual.png
+2026-11-17 16:25:32 [40808] Captura D:\Tools\ManoSegura\shots\routers_actual.png
+2026-11-17 16:26:40 [35392] CMD: help  [dry-run]
+2026-11-17 16:27:26 [43648] CMD: list-windows  [dry-run]
+2026-11-17 16:27:42 [39860] CMD: status  [dry-run]
+2026-11-17 16:28:12 [36648] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\tplink_ahora.png
+2026-11-17 16:28:12 [36648] Captura D:\Tools\ManoSegura\shots\tplink_ahora.png
+2026-11-17 16:28:25 [37060] CMD: list-windows  [dry-run]
+2026-11-17 16:28:30 [32412] CMD: focus 655632 [dry-run]
+2026-11-17 16:28:36 [37908] CMD: focus 655632
+2026-11-17 16:28:45 [37908] Usuario activo modo confianza 47 min
+2026-11-17 16:28:45 [37908] PERMITIDO: Elegir como ventana objetivo y traerla al frente: | XX532v - Brave
+2026-11-17 16:28:57 [40464] CMD: click 1336 176 left [dry-run]
+2026-11-17 16:29:02 [39660] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\antes_advanced.png
+2026-11-17 16:29:02 [39660] Captura D:\Tools\ManoSegura\shots\antes_advanced.png
+2026-11-17 16:29:08 [40340] CMD: click 1336 176 left
+2026-11-17 16:29:09 [42596] CMD: _panic 
+2026-11-17 16:29:10 [40340] AUTO (modo confianza): Clic left en (1336,176) de la ventana
+Ventana: XX532v - Brave
+2026-11-17 16:29:10 [40340] HECHO clic left (1336,176) -> (1336,176)
+2026-11-17 16:29:10 [42596] PANICO: escuchando Ctrl+Alt+P
+2026-11-17 16:29:22 [47404] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\after_advanced.png
+2026-11-17 16:29:22 [47404] Captura D:\Tools\ManoSegura\shots\after_advanced.png
+2026-11-17 16:29:31 [47680] CMD: click 922 366 left [dry-run]
+2026-11-17 16:29:37 [37400] CMD: click 922 366 left
+2026-11-17 16:29:37 [37400] AUTO (modo confianza): Clic left en (922,366) de la ventana
+Ventana: XX532v - Brave
+2026-11-17 16:29:37 [37400] HECHO clic left (922,366) -> (922,366)
+2026-11-17 16:29:44 [44612] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\after_network.png
+2026-11-17 16:29:45 [44612] Captura D:\Tools\ManoSegura\shots\after_network.png
+2026-11-17 16:30:02 [36704] CMD: click 926 824 left [dry-run]
+2026-11-17 16:30:12 [33808] CMD: click 926 824 left
+2026-11-17 16:30:12 [33808] AUTO (modo confianza): Clic left en (926,824) de la ventana
+Ventana: XX532v - Brave
+2026-11-17 16:30:12 [33808] HECHO clic left (926,824) -> (926,824)
+2026-11-17 16:30:21 [40512] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\virtual_servers.png
+2026-11-17 16:30:22 [40512] Captura D:\Tools\ManoSegura\shots\virtual_servers.png
+2026-11-17 16:30:36 [46500] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_ahora.png
+2026-11-17 16:30:37 [46500] Captura D:\Tools\ManoSegura\shots\asus_ahora.png
+2026-11-17 16:31:05 [46212] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_dentro.png
+2026-11-17 16:31:05 [46212] Captura D:\Tools\ManoSegura\shots\asus_dentro.png
+2026-11-17 16:31:11 [42352] CMD: list-windows  [dry-run]
+2026-11-17 16:31:17 [48168] CMD: focus 1707230 [dry-run]
+2026-11-17 16:31:22 [32336] CMD: focus 1707230
+2026-11-17 16:31:22 [32336] AUTO (modo confianza): Elegir como ventana objetivo y traerla al frente:
+Enrutador inalámbrico de ASUS RT-AX52 Pro - Mapa de la red - Brave
+2026-11-17 16:31:30 [40812] CMD: click 857 679 left [dry-run]
+2026-11-17 16:31:35 [40372] CMD: click 857 679 left
+2026-11-17 16:31:35 [40372] AUTO (modo confianza): Clic left en (857,679) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Mapa de la red - Brave
+2026-11-17 16:31:35 [40372] HECHO clic left (857,679) -> (857,679)
+2026-11-17 16:31:47 [42900] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_wan.png
+2026-11-17 16:31:48 [42900] Captura D:\Tools\ManoSegura\shots\asus_wan.png
+2026-11-17 16:31:55 [46772] CMD: click 1400 245 left [dry-run]
+2026-11-17 16:32:03 [41300] CMD: click 1400 245 left
+2026-11-17 16:32:03 [41300] AUTO (modo confianza): Clic left en (1400,245) de la ventana
+Ventana: Enrutador inalámbrico de ASUS RT-AX52 Pro - Conexión a Internet - Brave
+2026-11-17 16:32:03 [41300] HECHO clic left (1400,245) -> (1400,245)
+2026-11-17 16:32:11 [44600] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\asus_virtual.png
+2026-11-17 16:32:11 [44600] Captura D:\Tools\ManoSegura\shots\asus_virtual.png
+2026-11-17 16:32:49 [33912] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\amp_ahora.png
+2026-11-17 16:32:49 [33912] Captura D:\Tools\ManoSegura\shots\amp_ahora.png
+2026-11-17 16:33:00 [47176] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\amp_loaded.png
+2026-11-17 16:33:00 [47176] Captura D:\Tools\ManoSegura\shots\amp_loaded.png
+2026-11-17 16:33:18 [45364] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\amp_instance.png
+2026-11-17 16:33:19 [45364] Captura D:\Tools\ManoSegura\shots\amp_instance.png
+2026-11-17 16:34:14 [42788] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\amp_later.png
+2026-11-17 16:34:14 [42788] Captura D:\Tools\ManoSegura\shots\amp_later.png
+2026-11-17 16:34:51 [42060] CMD: list-windows  [dry-run]
+2026-11-17 16:34:58 [41228] CMD: focus 1773386 [dry-run]
+2026-11-17 16:35:05 [6416] CMD: focus 1773386
+2026-11-17 16:35:06 [6416] AUTO (modo confianza): Elegir como ventana objetivo y traerla al frente:
+AMP - Application Management Panel - Brave
+2026-11-17 16:35:12 [42396] CMD: key f12 [dry-run]
+2026-11-17 16:35:18 [41564] CMD: key f12
+2026-11-17 16:35:18 [41564] AUTO (modo confianza): Pulsar teclas: f12
+Ventana: AMP - Application Management Panel - Brave
+2026-11-17 16:35:18 [41564] HECHO tecla f12
+2026-11-17 16:35:27 [43024] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\amp_devtools.png
+2026-11-17 16:35:27 [43024] Captura D:\Tools\ManoSegura\shots\amp_devtools.png
+2026-11-17 16:35:33 [45828] CMD: click 1625 129 left [dry-run]
+2026-11-17 16:35:41 [46952] CMD: click 1625 129 left
+2026-11-17 16:35:42 [46952] AUTO (modo confianza): Clic left en (1625,129) de la ventana
+Ventana: AMP - Application Management Panel - Brave
+2026-11-17 16:35:42 [46952] HECHO clic left (1625,129) -> (1625,129)
+2026-11-17 16:35:52 [36988] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\amp_console.png
+2026-11-17 16:35:53 [36988] Captura D:\Tools\ManoSegura\shots\amp_console.png
+2026-11-17 16:36:09 [37056] CMD: screenshot hwnd 1773386 D:\Tools\ManoSegura\shots\amp_hwnd.png
+2026-11-17 16:36:09 [37056] Captura D:\Tools\ManoSegura\shots\amp_hwnd.png
+2026-11-17 16:36:32 [46380] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\edge_amp.png
+2026-11-17 16:36:33 [46380] Captura D:\Tools\ManoSegura\shots\edge_amp.png
+2026-11-17 16:41:54 [38556] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\amp_final_check.png
+2026-11-17 16:41:55 [38556] Captura D:\Tools\ManoSegura\shots\amp_final_check.png
+2026-11-17 19:55:50 [43680] CMD: list-windows  [dry-run]
+2026-11-17 19:55:59 [36336] CMD: focus 1773386 [dry-run]
+2026-11-17 19:56:07 [37136] CMD: focus 1773386
+2026-11-17 19:56:27 [37136] CANCELADO: Elegir como ventana objetivo y traerla al frente: | Centro | Cloudflare - Brave
+2026-11-17 19:56:27 [37136] CANCELADO: focus
+2026-11-17 19:57:50 [33640] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\srv_ahora.png
+2026-11-17 19:57:51 [33640] Captura D:\Tools\ManoSegura\shots\srv_ahora.png
+2026-11-17 19:58:24 [42140] CMD: list-windows  [dry-run]
+2026-11-17 19:58:33 [36516] CMD: focus 1773386 [dry-run]
+2026-11-17 19:58:44 [26916] CMD: focus 1773386
+2026-11-17 19:58:47 [26916] Usuario activo modo confianza 10 min
+2026-11-17 19:58:47 [26916] PERMITIDO: Elegir como ventana objetivo y traerla al frente: | Dominios | Cloudflare - Brave
+2026-11-17 19:59:04 [19776] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\dns_page.png
+2026-11-17 19:59:05 [19776] Captura D:\Tools\ManoSegura\shots\dns_page.png
+2026-11-17 19:59:16 [51180] CMD: click 801 443 left [dry-run]
+2026-11-17 19:59:25 [51000] CMD: click 801 443 left
+2026-11-17 19:59:25 [51000] AUTO (modo confianza): Clic left en (801,443) de la ventana
+Ventana: Dominios | Cloudflare - Brave
+2026-11-17 19:59:25 [51000] HECHO clic left (801,443) -> (801,443)
+2026-11-17 19:59:43 [51692] CMD: screenshot monitor 0 D:\Tools\ManoSegura\shots\zone_page.png
+2026-11-17 19:59:43 [51692] Captura D:\Tools\ManoSegura\shots\zone_page.png
+2026-11-17 19:59:57 [42252] CMD: click 66 757 left [dry-run]
+2026-11-17 19:59:57 [42252] RECHAZADO: Ventana PROHIBIDA por reglas de seguridad (login/contrasena, Gmail, X, pagos): 'pilahito.org | pilahito.org | Pilahito1chico@gmail.com's Account | Cloudflare - Brave'
+2026-12-04 15:45:31 [32864] CMD: status 
+2026-12-04 15:45:31 [32864] CMD: list-windows 
+2026-12-04 15:47:06 [23372] CMD: list-windows 
+2026-12-04 15:47:14 [25608] CMD: list-windows 
+2026-12-05 15:49:21 [18572] CMD: list-windows 
+2026-12-05 15:53:43 [31140] CMD: list-windows 
+2026-12-05 15:54:42 [13576] CMD: screenshot hwnd 592472 C:\Users\David\asus-estado-20261205-1452.png
+2026-12-05 15:54:42 [13576] Captura C:\Users\David\asus-estado-20261205-1452.png
+2026-12-05 16:15:01 [28704] CMD: list-windows 
+2026-12-05 20:28:56 [29552] CMD: list-windows 
+2026-12-05 21:32:53 [17792] CMD: list-windows 
+2026-12-05 21:33:04 [19796] CMD: list-windows 
+2026-12-05 22:19:37 [7556] CMD: list-windows 
+2026-12-05 22:27:24 [35468] CMD: list-windows 

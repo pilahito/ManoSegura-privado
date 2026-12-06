@@ -1,0 +1,7 @@
+{
+  "TargetMonitor": "primary",
+  "ShotsDir": "",
+  "ConfirmTimeoutSec": 60,
+  "TrustMaxMinutes": 480,
+  "ExtraBlockedTitles": []
+}
